@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1763460078371,
+      "tag": "0000_huge_dakota_north",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1763460144686,
+      "tag": "0001_wet_shockwave",
+      "breakpoints": true
+    }
+  ]
+}
